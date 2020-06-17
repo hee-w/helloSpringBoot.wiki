@@ -23,6 +23,15 @@
 ![image](https://user-images.githubusercontent.com/55985142/84888507-54c46800-b0d2-11ea-88a1-789778d4f79a.png)
 
 
+**Fetch all products of a category: http://localhost:9090/api/v1/products/category/{category}**
+* GET method 이용하여 category 검색
+
+![image](https://user-images.githubusercontent.com/55985142/84892846-43328e80-b0d9-11ea-8395-af03155e8478.png)
+
+> postman url이 한글 지원을 해주지 않아 category를 영어로 바꿔서 다시 실행시켰습니다. 
+> 이 부분을 마지막으로 했기 때문에 다른 캡쳐화면과 data.sql 파일에서는 category가 한글로 되어있는점 양해 부탁드립니다. 
+
+
 **POST http://localhost:9090/api/v1/products**
 * POST method 이용하여 상품추가
 ![image](https://user-images.githubusercontent.com/55985142/84888679-9b19c700-b0d2-11ea-96ba-3548c1b41871.png)
