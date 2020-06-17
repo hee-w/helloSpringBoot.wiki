@@ -18,7 +18,7 @@
 ![image](https://user-images.githubusercontent.com/55985142/84888507-54c46800-b0d2-11ea-88a1-789778d4f79a.png)
 
 
-**POST http://localhost:9090/api/v1/products **
+**POST http://localhost:9090/api/v1/products**
 * POST method 이용하여 상품추가
 ![image](https://user-images.githubusercontent.com/55985142/84888679-9b19c700-b0d2-11ea-96ba-3548c1b41871.png)
 * GET method로 추가된 상품 확인 (id=11)
