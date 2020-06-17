@@ -7,19 +7,16 @@
 ![image](https://user-images.githubusercontent.com/55985142/84888271-fe572980-b0d1-11ea-8ce0-c94b70acf010.png)
 
 
-**Get details of products with id : http://localhost:8080/api/v1/products/{id}**
+**Get details of products with id=N: http://localhost:8080/api/v1/products/{id}**
 * GET method 이용하여 특정 id값의 상품 보기
 
 > id=1
-
 ![image](https://user-images.githubusercontent.com/55985142/84888495-52620e00-b0d2-11ea-8536-de6c38ea75a6.png)
 
 > id=8
-
 ![image](https://user-images.githubusercontent.com/55985142/84888485-5130e100-b0d2-11ea-8b2e-e450f47730f4.png)
 
 > id=5
-
 ![image](https://user-images.githubusercontent.com/55985142/84888507-54c46800-b0d2-11ea-88a1-789778d4f79a.png)
 
 
@@ -30,6 +27,8 @@
 
 > postman url이 한글 지원을 해주지 않아 category를 영어로 바꿔서 다시 실행시켰습니다. 
 > 이 부분을 마지막으로 했기 때문에 다른 캡쳐화면과 data.sql 파일에서는 category가 한글로 되어있는점 양해 부탁드립니다. 
+
+
 
 
 **POST http://localhost:9090/api/v1/products**
