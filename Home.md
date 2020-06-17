@@ -25,8 +25,8 @@
 
 ![image](https://user-images.githubusercontent.com/55985142/84892846-43328e80-b0d9-11ea-8395-af03155e8478.png)
 
-> postman url이 한글 지원을 해주지 않아 category를 영어로 바꿔서 다시 실행시켰습니다. 
-> 이 부분을 마지막으로 했기 때문에 다른 캡쳐화면과 data.sql 파일에서는 category가 한글로 되어있는점 양해 부탁드립니다. 
+> postman url은 한글 지원이 안되어서 category를 영어로 바꿔 다시 실행을 하였습니다. 
+> 이 부분을 마지막으로 했기 때문에 다른 Postman 관련 화면에서는 category가 한글로 되어있는점 양해 부탁드립니다. 
 
 
 
